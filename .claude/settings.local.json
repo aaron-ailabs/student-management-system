@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(git config:*)",
+      "Bash(git show-ref:*)",
+      "Bash(git fsck:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(git symbolic-ref:*)"
+    ]
+  }
+}
